@@ -1,15 +1,3 @@
----
-title: MERIDIAN GATEWAY
-emoji: 🛡️
-colorFrom: blue
-colorTo: gray
-sdk: streamlit
-sdk_version: "1.38.0"
-python_version: "3.10"
-app_file: app.py
-pinned: false
----
-
 # Meridian Gateway
 
 Masks sensitive data in employee prompts before external LLM calls and restores it in responses.
